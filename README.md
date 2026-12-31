@@ -40,4 +40,6 @@ Président du **Volley-Ball Ollioulais**, passionné de tech et de domotique (Ho
 
 - 🌐 Portfolio : [dg-dev.pro](https://dg-dev.pro)
 - ✉️ E-mail : [contact@dg-dev.pro](mailto:contact@dg-dev.pro)
+- 📸 Instagram : [@dgdev_toulon](https://www.instagram.com/dgdev_toulon)
+- 👍 Facebook : [DG-Dev](https://www.facebook.com/share/1FjqcMf5wV/)
 - 💬 Ou directement ici, sur GitHub
